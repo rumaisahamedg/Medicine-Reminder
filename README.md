@@ -275,12 +275,6 @@ git push origin feature/your-feature-name</code></pre>
 
 <p>For major changes, please open an issue first to discuss your ideas.</p>
 
-<h2>📄 License</h2>
-
-<p>
-  This project is licensed under the <strong>Apache License 2.0</strong>.
-  See the <a href="LICENSE">LICENSE</a> file for more details.
-</p>
 
 <hr>
 
