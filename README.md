@@ -240,7 +240,7 @@ Android Developer | Open Source Enthusiast
 <br>
 <b>LinkedIn:</b> <a href="https://www.linkedin.com/in/rumaisahamedg">rumaisahamedg</a>
 <br>
-<b>Username:</b> @rumaiz_029
+<b>Instagram:</b> @rumaiz_029
 </p>
 
 <p align="center">
